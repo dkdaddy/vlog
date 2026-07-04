@@ -37,7 +37,8 @@ const DIARY_CONFIG = {
             videos: [
                 { src: "Video%20Diary/2.%20Tuesday/001.MOV", title: "Tour part 1" },
                 { src: "Video%20Diary/2.%20Tuesday/002.MOV", title: "Tour part 2" },
-                { src: "Video%20Diary/2.%20Tuesday/003.MOV", title: "Strange Note" }
+                { src: "Video%20Diary/2.%20Tuesday/003.MOV", title: "Tour part 3" },
+                { src: "Video%20Diary/2.%20Tuesday/004.MOV", title: "Strange Note" }
             ]
         },
         {
