@@ -27,7 +27,7 @@ const DIARY_CONFIG = {
             label: "Day 1",
             date: "Monday, 29 June 2026",
             videos: [
-                { src: "video%20diary/1.%20Monday/001.MOV", title: "Intro" }
+                { src: "Video%20Diary/1.%20Monday/001.MOV", title: "Intro" }
             ]
         },
         {
@@ -35,9 +35,9 @@ const DIARY_CONFIG = {
             label: "Day 2",
             date: "Tuesday, 30 June 2026",
             videos: [
-                { src: "video%20diary/2.%20Tuesday/001.MOV", title: "Tour part 1" },
-                { src: "video%20diary/2.%20Tuesday/002.MOV", title: "Tour part 2" },
-                { src: "video%20diary/2.%20Tuesday/003.MOV", title: "Strange Note" }
+                { src: "Video%20Diary/2.%20Tuesday/001.MOV", title: "Tour part 1" },
+                { src: "Video%20Diary/2.%20Tuesday/002.MOV", title: "Tour part 2" },
+                { src: "Video%20Diary/2.%20Tuesday/003.MOV", title: "Strange Note" }
             ]
         },
         {
@@ -45,7 +45,7 @@ const DIARY_CONFIG = {
             label: "Day 3",
             date: "Wednesday, 1 July 2026",
             videos: [
-                { src: "video%20diary/3.%20Wednesday/001.MOV", title: "The Present" }
+                { src: "Video%20Diary/3.%20Wednesday/001.MOV", title: "The Present" }
             ]
         },
         {
@@ -53,9 +53,9 @@ const DIARY_CONFIG = {
             label: "Day 4",
             date: "Thursday, 2 July 2026",
             videos: [
-                { src: "video%20diary/4.%20Thursday/001.MOV", title: "The Worry" },
-                { src: "video%20diary/4.%20Thursday/002.MOV", title: "The Key" },
-                { src: "video%20diary/4.%20Thursday/003.MOV", title: "The Threat" }
+                { src: "Video%20Diary/4.%20Thursday/001.MOV", title: "The Worry" },
+                { src: "Video%20Diary/4.%20Thursday/002.MOV", title: "The Key" },
+                { src: "Video%20Diary/4.%20Thursday/003.MOV", title: "The Threat" }
             ]
         }
     ]
